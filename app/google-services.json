@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "923685614756",
+    "project_id": "login-registration-e9825",
+    "storage_bucket": "login-registration-e9825.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:923685614756:android:cbe086862af9e15b652231",
+        "android_client_info": {
+          "package_name": "com.example.login_registration"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA7cgZ3optLYWXCrVHQRpLiIBeATxQK990"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
